@@ -1,10 +1,15 @@
 {
- "version": "3.04 BETA",
+ "version": "3.14 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 3853888,
-   "sha": "676eafaf6b5ac039a1c91f8e5690900db75b9bd7fa2c41a7799667bc1a0096eb"
+   "size": 3875136,
+   "sha": "04646b2dccf4914e222ce1f7056a2379ee2bde22b15812568491ca4d1c108ef8"
+  },
+  {
+   "name": "patch1.pck",
+   "size": 13823104,
+   "sha": "57246a23be7407254ef3f0bc0f872523390f4f80c522034172d0cd08c76bfffb"
   }
  ]
 }

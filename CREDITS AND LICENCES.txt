@@ -19,12 +19,16 @@ MODELS AND TEXTURES
   - Microsoft Rocketbox avatars and motion capture, (c) Microsoft. MIT. Altered: skin, clothes, wounds and textures repainted.
   - AR-7 Vanguard, VX-45 Viper, SG-12 Breacher, P-9 Warden, LR-9 Helios (here: WHITEOUT), OX-1 Zenith (here: ZENITH), PX-3 Nova, M6 Tempest, RL-84 Hammerfall, CK-7 Fang by Jaineil Rana / Jaking Company, AAA Weapon Pack. MIT / CC BY 4.0. Altered: Zenith had its solar panels and dish removed and handles added; Vanguard and Helios have new camos. https://github.com/jaineil32624/AAA-Weapon-Pack
   - Kar98k, M1 Garand, Thompson, MP 40, StG 44, PPSh-41, FG 42, MG 42 and the M1897 trench gun: modelled for this game by Omega.
+    Flamethrower and Collapsar: also built for this game.
     Wood grain from Poly Haven (CC0).
   - Remington 870 by ccransh and tris09 (hand pose reference). CC BY 4.0.
   - P38 pistol: "Service Pistol" by Poly Haven. CC0.
   - Hornet, the P-9 Warden Auto's magazine and brake, the ski racks, boots, coats, snowshoes, sled, antler chandelier,
     trail map and ski posters: made for this game by Omega.
-  - Stormcaller and Will-o'-Wisp are built on the AR-7 Vanguard (above) and the SCAR (below), with parts added.
+  - Stormcaller: the SR-338 Longbow by Jaineil Rana / Jaking Company (AAA Weapon Pack, MIT / CC BY 4.0). Altered: scope removed, textures resized,
+    coils, muzzle fork and storm scope added.
+  - Will-o'-Wisp is built on the SCAR (below), with parts added.
+  - Foregrips, lasers, flashlights, the storm scope and the snow wolves' ice burst: made for this game.
   - M4A1 by Firewarden. CC BY 4.0.
   - SCAR-L by Hitansh_3DArtist. CC BY 4.0.
   - MP5 by Rotuma. CC BY 4.0. Altered: new surface textures.
