@@ -1,0 +1,229 @@
+OMEGA: LAST LIGHT  -  CREDITS AND LICENCES
+==============================================
+
+Omega: Last Light was made by Omega. The code, the lodge, the hand-built guns, the grenade and its blast, the drinks machines and their art, the jukebox, the story, the camos, the hip hop, the dubstep and the song arrangements were made for this game.
+
+Everything below was made by other people and is used under the licence shown. Keep this file with the game when you share it.
+
+ENGINE
+  Godot Engine 4.4.1, (c) Juan Linietsky, Ariel Manzur and contributors. MIT. https://godotengine.org/license
+
+TELEVISION BROADCAST
+  - Clips and voices from "Night of the Living Dead" (1968), directed by George A. Romero, Image Ten. Public domain in the United States: it was released without a copyright notice. Recut, colorized, redrawn, and the voices altered. Rules can differ in other countries.
+  - Colorized with DDColor (Apache 2.0). Road footage, props, titles and graphics made for this game.
+
+MODELS AND TEXTURES
+  - Poly Haven (polyhaven.com), many artists. CC0.
+  - ambientCG (ambientcg.com). CC0.
+  - three-premade (npm), furniture, toys, vehicles, wolves, police car, helicopter. CC0.
+  - Microsoft Rocketbox avatars and motion capture, (c) Microsoft. MIT. Altered: skin, clothes, wounds and textures repainted.
+  - AR-7 Vanguard, VX-45 Viper, SG-12 Breacher, P-9 Warden, LR-9 Helios (here: WHITEOUT), OX-1 Zenith (here: ZENITH), PX-3 Nova, M6 Tempest, RL-84 Hammerfall, CK-7 Fang by Jaineil Rana / Jaking Company, AAA Weapon Pack. MIT / CC BY 4.0. Altered: Zenith had its solar panels and dish removed and handles added; Vanguard and Helios have new camos. https://github.com/jaineil32624/AAA-Weapon-Pack
+  - Kar98k, M1 Garand, Thompson, MP 40, StG 44, PPSh-41, FG 42, MG 42 and the M1897 trench gun: modelled for this game by Omega.
+    Wood grain from Poly Haven (CC0).
+  - Remington 870 by ccransh and tris09 (hand pose reference). CC BY 4.0.
+  - P38 pistol: "Service Pistol" by Poly Haven. CC0.
+  - Hornet, the P-9 Warden Auto's magazine and brake, the ski racks, boots, coats, snowshoes, sled, antler chandelier,
+    trail map and ski posters: made for this game by Omega.
+  - Stormcaller and Will-o'-Wisp are built on the AR-7 Vanguard (above) and the SCAR (below), with parts added.
+  - M4A1 by Firewarden. CC BY 4.0.
+  - SCAR-L by Hitansh_3DArtist. CC BY 4.0.
+  - MP5 by Rotuma. CC BY 4.0. Altered: new surface textures.
+  - M24 (hand pose reference) by Naudaff3D. CC BY 4.0.
+  - AWM by erhanmatur. CC BY 4.0.
+  - P226 by Alexcanot. CC BY 4.0. Altered: new surface textures, markings removed.
+  - M1911 by egorbelous. CC BY 4.0.
+  - SMG-45 from "FPS Animated SMG" by DJMaesen. CC BY 4.0. Altered: arms removed, parts separated. https://sketchfab.com/3d-models/fps-animated-smg-ea3dad7478624495a5a46f40127b0579
+  - Gloved arms by bumstrum / DJMaesen. CC BY 4.0. Altered.
+  - VSS and AK-47 by ArmsMuseum, nisu and taradavies. CC0. Altered: new surface textures on the AK-47.
+  - Red dot and holo sight by valterjherson1. CC BY 4.0.
+  - ACOG by Argentavisss, sniper scope by ense7en. CC BY 4.0.
+
+MUSIC
+  - Carol of the Bells, Honky-Tonk Villain, Thugs, Clowns, Wild Waters, The Haunting, King of the Desert, Purgatory's Mansion, Leaving Millie, Surreptitious by Tanner Helland (tannerhelland.com). CC BY 4.0. Volume levelled, converted to ogg.
+  - Christmas and folk songs: traditional, public domain, arranged for this game.
+  - From FreePD (freepd.com), all CC0. Volume levelled, some shortened, converted to ogg:
+    Still Pickin', Hillbilly Swing, Metaltania, Gansta Badger, Neon and Kickboxing, Goodnightmare by Kevin MacLeod. Barnville by Rafael Krux.
+    Trip Up North, Take the Ride, Bar Brawl, Downtown Boogie, Gotta Keep On Movin' by Bryan Teoh. Born Barnstomers by Brian Boyko.
+    Jack the Lumberer, Hippety Hop, Beat Thee, Uberpunch by Alexander Nakarada. Jethro on the Run (writer not named).
+    Rap with Metals, Driver, Deep Groove, Dark Shot, Light and Heavy, Outside by Frank Nora. Rebel, Mangler by Splintered Gypsy. Electroscat Trippityglitchhop by boringXtreme.
+  - Snowed In, Last Light, Truck Won't Start, Carol of the Drop: made for this game. (The tune of Carol of the Bells is in the public domain.)
+  - Dubstep Attack 1 to 9 and 666 by Soundtrack 4 Life (freemusicarchive.org). CC0.
+  - Maxi, Mega, Ultra, Extra, Super, Giga and Ultimate Metal by Loyalty Freak Music. CC0.
+  - 50 Over the Speed Limit, Broken Hustle, Gangsters in Space, Street Names, Night Life,
+    If Only to Kill, Dance of the Dead, All the Fight Left by HoliznaCC0. CC0.
+  - Bewitched by shortiefoeva2, Tunnel Vision by AudioWay, Dark Trap by davejf, Rap Trap by TheoJT
+    (freesound.org). CC0. Found by way of github.com/SoundSafari/CC0-1.0-Music.
+  - Instruments: FluidR3 GM soundfont by Frank Wen. MIT.
+
+VOICES
+  - The words some of the dead mumble, and the voice in the boiler room: cut from "Night of the Living Dead" (1968), public domain in the United States (see above). Cleaned up and altered.
+  - The opening, the rescue radio and the announcer: Kokoro-82M text to speech, Apache 2.0.
+
+SHARPER TEXTURES
+  - Some hand, gun, floor and wall textures were enlarged with Real-ESRGAN, (c) 2021 Xintao Wang. BSD 3-Clause: https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE
+
+GUN RECORDINGS
+  Cut up, layered and balanced for this game. All CC0.
+  - Free Firearm Sound Library.
+  - Freesound.org recordings, by way of the GunLib collection (Deases, CC0): AK-47 reload and RPG-7 load by serøutōnin--deprivəd, AWP reload by GFL7, Desert Eagle reload by TheRichardGamer, shotgun reload by lumikon, AK shot by LeMudCrab, "Sniper Fire" by qubodup, Desert Eagle shot by elliotlp, and recordings by waxsocks.
+
+GRENADE SOUNDS
+  - Built from the gun recordings above, thunder from Freesound.org by way of ESC-50 (chrscrwfrd18, daveincamas, kijjaz; CC0), and metal, dirt and debris from the FilmCow Royalty Free Sound Effects Library.
+
+CREATURE SOUNDS, FOOTSTEPS, BREATHING, FIRE
+  Cut up, layered and repitched from Freesound.org recordings, by way of the ESC-50 collection (K. J. Piczak):
+  - "Distressed Mother Cow and Calves.wav" by lolamadeus. CC0
+  - "Cow mooing in south of France (Limousin)" by felix.blume. CC0
+  - "Two bulls singing in the desert of Arizona" by felix.blume. CC0
+  - "Cows herd walking in the bush in Africa (Mali)" by felix.blume. CC0
+  - "ambience-Blaafarveverket 02-090721.wav" by ra_gun. CC0
+  - "Cows muing.wav" by Kulanen. CC0
+  - "Pig - Scream 5 - 96kHz.wav" by JarredGibb. CC0
+  - "Pigs in a farm (10 pigs inside a French farm)" by felix.blume. CC0
+  - "A pig grunting, grumbling and falling asleep (France, Limousin)" by felix.blume. CC0
+  - "Black_Pigs_Fighting_Alentejo_Portugal_2011.wav" by ideiasemvideo. CC0
+  - "Pig Squealing.mp3" by TheAcidRomance. CC0
+  - "Two pigs by the river, grunting and squealing. Iruya, Northwest Argentina. " by MatiasEzcurra. CC0
+  - "Pigs in an intensive pigs farming, in Texas, USA." by felix.blume. CC0
+  - "107_snurken.aif" by Greencouch. CC-BY
+  - "Snores / Ronquidos" by lebosqui. CC-BY
+  - "STE-000.wav" by Daxter31. CC-BY
+  - "snore.wav" by sirplus. CC0
+  - "Snoring.wav" by everythingsounds. CC-BY
+  - "Snoring" by Erik Pritzens. CC0
+  - "Loud snoring" by samvanzoest. CC-BY
+  - "Cough 2.wav" by ecfike. CC0
+  - "tos1(16.01.2009).ogg" by aneolus. CC0
+  - "woman cough.wav" by bowlingballout. CC0
+  - "tos6(16.01.2009).ogg" by aneolus. CC0
+  - "Cough" by pikachu09. CC0
+  - "Cough!" by qubodup. CC0
+  - "Werewolf breathing and sniffing " by kd_jack. CC0
+  - "footsteps on wood" by Mydo1. CC0
+  - "Footsteps - Wood" by Fewes. CC-BY
+  - "Footsteps in Factory Hall on Wood and Concrete.wav" by RutgerMuller. CC0
+  - "footsteps wet snow.wav" by lwdickens. CC0
+  - "footsteps crunchy ice.wav" by lwdickens. CC0
+  - "footsteps on snow .mp3" by soundmary. CC-BY
+  - "footsteps - gravel pavement.wav" by soundmary. CC0
+  - "Wet Footsteps in Small Shower Cabin.wav" by RutgerMuller. CC0
+  - "Man breathing.wav" by jason130178. CC-BY
+  - "man breathing 140804_0339.wav" by klankbeeld. CC-BY
+  - "Breathing.mp3" by movethemoon. CC0
+  - "Foc.WAV" by Everard. CC0
+  - "Whelen WPS-3016 Siren.mp3" by 2887679652. CC0
+  - "breath.wav" by UncleSigmund, "3_Breath sport.wav" by mariiao2. CC0
+  And from the CC0-Public-Domain-Sounds library (github.com/lavenderdotpet), all CC0:
+  - Free Retro Arcade Sounds Pack by The Motion Monkey (themotionmonkey.co.uk)
+  - 80 CC0 creature SFX, 1 and 2, by rubberduck
+  - Angry dog recordings by MissLavs, and "Monster or beast sounds"
+  - Spoken "ow" and "get off me": Kokoro-82M text to speech, Apache 2.0
+
+LETTERING
+  - Bebas Neue, (c) 2019 The Bebas Neue Project Authors (github.com/dharmatype/Bebas-Neue). SIL Open Font License 1.1.
+  - Barlow Condensed, (c) 2017 The Barlow Project Authors (github.com/jpt/barlow). SIL Open Font License 1.1.
+  - Caveat, (c) 2014 The Caveat Project Authors (github.com/googlefonts/caveat). SIL Open Font License 1.1.
+  - Nothing You Could Do, (c) 2010 Kimberly Geswein (kimberlygeswein.com). SIL Open Font License 1.1.
+  - Reenie Beanie, (c) 2010 Typeco (james@typeco.com). SIL Open Font License 1.1.
+  - Special Elite, (c) 2010 Brian J. Bonislawsky DBA Astigmatic. Apache 2.0.
+  - Homemade Apple, (c) 2010 Font Diner, Inc. Apache 2.0.
+
+LICENCE TEXTS
+  MIT: https://opensource.org/license/mit
+  CC0: https://creativecommons.org/publicdomain/zero/1.0/
+  CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+THE MIT LICENCE (Godot Engine, Microsoft Rocketbox, AAA Weapon Pack, FluidR3)
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+THE SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
