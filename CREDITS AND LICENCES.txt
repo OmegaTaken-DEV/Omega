@@ -15,7 +15,8 @@ TELEVISION BROADCAST
 MODELS AND TEXTURES
   - Poly Haven (polyhaven.com), many artists. CC0.
   - ambientCG (ambientcg.com). CC0.
-  - three-premade (npm), furniture, toys, vehicles, wolves, police car, helicopter. CC0.
+  - three-premade (npm), furniture, toys, vehicles, wolves, police car. CC0.
+  - The helicopter: a model supplied by Tyler for this game, repainted. Source and licence to be confirmed.
   - Microsoft Rocketbox avatars and motion capture, (c) Microsoft. MIT. Altered: skin, clothes, wounds and textures repainted.
   - AR-7 Vanguard, VX-45 Viper, SG-12 Breacher, P-9 Warden, LR-9 Helios (here: WHITEOUT), OX-1 Zenith (here: ZENITH), PX-3 Nova, M6 Tempest, RL-84 Hammerfall, CK-7 Fang by Jaineil Rana / Jaking Company, AAA Weapon Pack. MIT / CC BY 4.0. Altered: Zenith had its solar panels and dish removed and handles added; Vanguard and Helios have new camos. https://github.com/jaineil32624/AAA-Weapon-Pack
   - Kar98k, M1 Garand, Thompson, MP 40, StG 44, PPSh-41, FG 42, MG 42 and the M1897 trench gun: modelled for this game by Omega.
@@ -61,7 +62,7 @@ MUSIC
 
 VOICES
   - The words some of the dead mumble, and the voice in the boiler room: cut from "Night of the Living Dead" (1968), public domain in the United States (see above). Cleaned up and altered.
-  - The opening, the rescue radio and the announcer: Kokoro-82M text to speech, Apache 2.0.
+  - The opening, the rescue crew, the Summit on the radio and the announcer: Kokoro-82M text to speech, Apache 2.0.
 
 SHARPER TEXTURES
   - Some hand, gun, floor and wall textures were enlarged with Real-ESRGAN, (c) 2021 Xintao Wang. BSD 3-Clause: https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE
