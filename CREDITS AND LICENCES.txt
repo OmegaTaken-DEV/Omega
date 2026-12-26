@@ -1,7 +1,7 @@
 OMEGA: LAST LIGHT  -  CREDITS AND LICENCES
 ==============================================
 
-Omega: Last Light was made by Omega. The code, the lodge, the hand-built guns, the grenade and its blast, the drinks machines and their art, the jukebox, the story, the camos, the hip hop, the dubstep and the song arrangements were made for this game.
+Omega: Last Light was made by Omega. The code, the lodge, the hand-built guns, the grenade blast, the drinks machines and their art, the jukebox, the story, the camos, the hip hop, the dubstep and the song arrangements were made for this game.
 
 Everything below was made by other people and is used under the licence shown. Keep this file with the game when you share it.
 
@@ -42,6 +42,30 @@ MODELS AND TEXTURES
   - VSS and AK-47 by ArmsMuseum, nisu and taradavies. CC0. Altered: new surface textures on the AK-47.
   - Red dot and holo sight by valterjherson1. CC BY 4.0.
   - ACOG by Argentavisss, sniper scope by ense7en. CC BY 4.0.
+
+NEW GUNS IN V 3.35
+  All altered: turned, resized, split into moving parts, textures resized and toned down for the lodge.
+  - Colt .44: "Revolver Colt Single Action Army LowPoly" by Dan. CC BY 4.0. https://sketchfab.com/3d-models/revolver-colt-single-action-army-lowpoly-3cbeeeca808744759464507450b26a50
+  - Navy revolver: "Revolver Navy Colt 1851 Silver" by Johan Pindeville. CC BY 4.0. https://sketchfab.com/3d-models/revolver-navy-colt-1851-silver-c254bb8ee01a4d9db9e6bbdc652d6c11
+  - .357 Python: "GameReady: Colt Python Revolver" by HYQQM. CC BY 4.0. https://sketchfab.com/3d-models/gameready-colt-python-revolver-3def6e3980e64dfa832f298004ce1b94
+  - .500 Magnum: "Smith & Wesson 500 Magnum" by Ole Gunnar Isager. CC BY 4.0. https://sketchfab.com/3d-models/smith-wesson-500-magnum-f7dbf63385644ab290b0f56428dcfde6
+  - USP .45: "HP USP 45" by Joche007. CC BY 4.0. https://sketchfab.com/3d-models/hp-usp-45-e27cf9dcff6b411cb5e7fe0544e402e4
+  - Beretta 92FS: "Beretta 92FS - Game Ready - FREE" by Ika3D. CC BY 4.0. https://sketchfab.com/3d-models/beretta-92fs-game-ready-free-292acdfd9889454e91a8cbc74c7fe808
+  - M1951: "Helwan Brigadier - Beretta M1951 Pistol" by N-GONE. CC BY 4.0. https://sketchfab.com/3d-models/helwan-brigadier-beretta-m1951-pistol-868db2e178274a5ca842de470311606f
+  - Ruger Mark IV: "Ruger Mark lV Free Model" by Danya. CC BY 4.0. https://sketchfab.com/3d-models/ruger-mark-lv-free-model-00e73660eeae4bb49d5442b06f51d881
+  - Desert Eagle: "Desert Eagle" by ELIZION. CC BY 4.0. https://sketchfab.com/3d-models/desert-eagle-cabde59f5cf24effaf80536e35d04e95
+  - Glock: "GLOCK" by h1ggs. CC BY 4.0. https://sketchfab.com/3d-models/glock-4a92e03e98ea42b58a56a8235cee8ddd
+  - Double barrel: "IZH-27" by PeLmEsHkO. CC BY 4.0. https://sketchfab.com/3d-models/izh-27-7d9b3e3ea2ad4cab841a7b26ea0d3562
+  - Sawn-off: "Antique Double-Shotgun" by h1ggs. CC BY 4.0. https://sketchfab.com/3d-models/antique-double-shotgun-f6b80bb54c5541fe91b807b3b050d366
+  - Uzi: "UZI 9mm" by DanielCollado. CC BY 4.0. https://sketchfab.com/3d-models/uzi-9mm-8cc32c254db1415e928a990e90d547c8
+  - M79: "M79 grenade launcher" by KSOID. CC BY 4.0. https://sketchfab.com/3d-models/m79-grenade-launcher-4ff50f2f9f02430093f1e03e959aa889
+  - P90: "SMG_90" by TORI106. CC BY 4.0. https://sketchfab.com/3d-models/smg-90-3b5371ff0db24407ab592997e5038ad3
+  - M16: "M16 Assault Rifle" by Mateusz Woliński. CC BY 4.0. https://sketchfab.com/3d-models/m16-assault-rifle-339d0f7b21024387853dd926a5d51b50
+  - MK18: "Assault rifle M4A1" by bobeer. CC BY 4.0. https://sketchfab.com/3d-models/assault-rifle-m4a1-1b858701dd7142d9b82bbe3fd121a97b
+  - Frag grenade, stick grenade, Luger, Makarov, TT-33 and the other added guns: models supplied by Tyler for this game. Source and licence to be confirmed.
+
+OPENING FILM
+  - Made for this game by Omega, with pictures from the game and the sounds listed below.
 
 MUSIC
   - Carol of the Bells, Honky-Tonk Villain, Thugs, Clowns, Wild Waters, The Haunting, King of the Desert, Purgatory's Mansion, Leaving Millie, Surreptitious by Tanner Helland (tannerhelland.com). CC BY 4.0. Volume levelled, converted to ogg.
