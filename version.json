@@ -1,35 +1,95 @@
 {
- "version": "3.35 BETA",
+ "version": "4.25 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 4004608,
-   "sha": "5ab53c5c6d8785252e2aa97e144c3c4787785f5e7757ea3b6c2bb39e3356c7ce"
+   "size": 4374624,
+   "sha": "6e48977bc63f2ecb1ee685b01612551d3172286129174e0fd6a93447640b6070"
   },
   {
    "name": "patch1.pck",
-   "size": 86021280,
-   "sha": "e55f95e8d88506ab9119b822ece59c9d7a6d538eb48f6a198e12efe2cfe202a4"
+   "size": 87420480,
+   "sha": "efd181614efc437392396973d86b3db21bc1f5d7baca4fd54403d01d6610d7b1"
+  },
+  {
+   "name": "patch10.pck",
+   "size": 89410592,
+   "sha": "72e2853f90e40de117b629c1a9e35e479b8cbb69a2ff75ba9e44be98663232eb"
+  },
+  {
+   "name": "patch11.pck",
+   "size": 87548640,
+   "sha": "f3ed21de64a189902803acbc28e3457a39e84d255704121b0e322f23270b41fe"
+  },
+  {
+   "name": "patch12.pck",
+   "size": 89829856,
+   "sha": "df85d3538e08c83781c52c49554ed3a88c22247892bcc22886a89e909a5dd43d"
+  },
+  {
+   "name": "patch13.pck",
+   "size": 89997792,
+   "sha": "4b96110c22b07897c7d113eb463d5ad4e8ee19cdb47cd83a97fde6a345088135"
+  },
+  {
+   "name": "patch14.pck",
+   "size": 84701120,
+   "sha": "d4d23287a3cd339f60723b9c0b3953a834436813dfd954f8c7aee441a1f3e68c"
+  },
+  {
+   "name": "patch15.pck",
+   "size": 88285024,
+   "sha": "48e06a4dc6c8c7267aa904aef0ffa9af5d801d62d1d27e4f0c2ad3e8639afbf3"
+  },
+  {
+   "name": "patch16.pck",
+   "size": 81423840,
+   "sha": "9e346189adb898d30c2b321ec7d4e71b6b502c9993f39c5dbacd81bcffec1904"
+  },
+  {
+   "name": "patch17.pck",
+   "size": 53903648,
+   "sha": "30a3ddfb3632a306dd1f39fad9d69d6b4a856445416770988459d5bddb1315b5"
   },
   {
    "name": "patch2.pck",
-   "size": 87406976,
-   "sha": "e6f91d3ae340acb4bd0b6c57c9cfdd04a8b78cd40c5aa87be04a565543ea8012"
+   "size": 89908128,
+   "sha": "52b4e3ec240089e19daf50806cd24b9ac62f326e014f721ab7cf9f2c0e84dfb5"
   },
   {
    "name": "patch3.pck",
-   "size": 87235616,
-   "sha": "5bce03efab50cbca838a9a549ac78b1c6c4655db9ec5c501c1af92b079768d0d"
+   "size": 87554336,
+   "sha": "043ca1a202c705fe5a1c6ec31917f12b462b5ba7083e36f9d9ef89b74551c435"
   },
   {
    "name": "patch4.pck",
-   "size": 89606080,
-   "sha": "0a464fc7ac60c6833d7b786212f46311feda70aa9622e4e90e98ba73c6ff4971"
+   "size": 79232960,
+   "sha": "d60755b18984bce39778c5ced8970d69616a15705becfbf4dc21a3e75e2e06d8"
   },
   {
    "name": "patch5.pck",
-   "size": 68349984,
-   "sha": "f810eeb86b6f3d6cb44a36514f2221060f5860bdfaf4ed3e6bd2c85d5f65f409"
+   "size": 87673184,
+   "sha": "5c43e755882a0c7044d88095a71759067911040644db191155cb21f4ed2f0d93"
+  },
+  {
+   "name": "patch6.pck",
+   "size": 88898240,
+   "sha": "530c4ebf7c44d8b4b3e841ac9c4a8578d6da0cf4c69a5f6a873a06fad74b07bf"
+  },
+  {
+   "name": "patch7.pck",
+   "size": 89615808,
+   "sha": "f2ca4ae119e6ed13647218da17ea93e16270720c5158f9bd82c65b705840645c"
+  },
+  {
+   "name": "patch8.pck",
+   "size": 83412992,
+   "sha": "f4ed517171082303f31c29453fe84e936b2b750643a466be2e7eaf79b74303fe"
+  },
+  {
+   "name": "patch9.pck",
+   "size": 86788608,
+   "sha": "e3a08ddcae8ad1fd080dded4c49d80fec3d7ae15d7153f70d4feb9a05b5623ef"
   }
  ]
 }

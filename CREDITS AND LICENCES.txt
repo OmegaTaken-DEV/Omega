@@ -148,6 +148,41 @@ CREATURE SOUNDS, FOOTSTEPS, BREATHING, FIRE
   - Angry dog recordings by MissLavs, and "Monster or beast sounds"
   - Spoken "ow" and "get off me": Kokoro-82M text to speech, Apache 2.0
 
+SUMMIT STATION MODELS (all CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ , resized and some repainted)
+- Autopsy Lab - Assets, by SeverDoes3D. https://sketchfab.com/3d-models/autopsy-lab-assets-5ceaaa4482a84774b9922366cfb228e7
+- Hospital Bed, by Stefan_dot_obj. https://sketchfab.com/3d-models/hospital-bed-03df7ef3e6b6457c9d2846299e512cdf
+- Office chair, by THEwolf12z. https://sketchfab.com/3d-models/office-chair-b949e031feca40a6a45e33a3e649a276
+- Black Leather Office Chair Free, by dopaminecat. https://sketchfab.com/3d-models/black-leather-office-chair-free-ca9d09ae99ec4b3aaa2e0eb1522982ef
+- High-Poly Office Chair, by kilicarslan. https://sketchfab.com/3d-models/high-poly-office-chair-fa2d5243f916407a93db7efcaae75e0d
+- Chemistry Glassware, by maxdragonn. https://sketchfab.com/3d-models/chemistry-glassware-b8594f7dc7e8442dbaaae7a11da4a962
+- Factory Props, by Thomas_Crozelon. https://sketchfab.com/3d-models/factory-props-ee08d29bc6cd411e845e50903e4060ca
+- Realistic HD Male fern (34/50), by PlantCatalog. https://sketchfab.com/3d-models/realistic-hd-male-fern-3450-52c031f775594fcf93afb0096438991d
+- Filing Cabinet - 6MB, by Mehdi Shahsavan. https://sketchfab.com/3d-models/filing-cabinet-6mb-d217a4bbdfa2426eb32ebf3b1007a8c3
+- Fluorescent Light Fixtures - 4x 4096px², by Mark Peters. https://sketchfab.com/3d-models/fluorescent-light-fixtures-4x-4096px2-2a05034d61dc49bf81b33de44add7aa8
+- Hospital Room, by Uğur Yakışık. https://sketchfab.com/3d-models/hospital-room-39d5f1555a26402ab1a54ffbaa8afec1
+- Shapespark low poly interior plants kit, by Shapespark. https://sketchfab.com/3d-models/shapespark-low-poly-interior-plants-kit-d5076d4505804c1c89893a8b99b33fe4
+- Kitchen - Assets, by SeverDoes3D. https://sketchfab.com/3d-models/kitchen-assets-1bf20d2de7f749d889d69c42207ca669
+- Lab Kit, by A9908244. https://sketchfab.com/3d-models/lab-kit-fb2a28f1476f455390fa252c59ce5c76
+- Lab Shelf & Utility Cart | Virus Laboratory, by Naked Singularity Studio. https://sketchfab.com/3d-models/lab-shelf-utility-cart-virus-laboratory-f0a63ba527db45be91b5520ae4470dbd
+- School Locker, by eskethot. https://sketchfab.com/3d-models/school-locker-e6bc50e4ee8e47ae92811b355a824ed0
+- medical monitor, by brodys_arts. https://sketchfab.com/3d-models/medical-monitor-84aa2c97829b4557bc077e8006d97e58
+- Microscope, by VeeRuby Technologies Pvt Ltd. https://sketchfab.com/3d-models/microscope-2435e338bf7541a4b919e53df50eeeea
+- Monstera B02, by MozzarellaARC. https://sketchfab.com/3d-models/monstera-b02-cb9396f16eef466cad54761c99f64d50
+- Monstera plant, by Nomeda Repsaite. https://sketchfab.com/3d-models/monstera-plant-650a22c3fbda469aa4f70b4447d02c56
+- Office - Assets, by SeverDoes3D. https://sketchfab.com/3d-models/office-assets-16c1a779bb0a4055a26367741d39e059
+- Industrial Control Panel Box, by hamster228. https://sketchfab.com/3d-models/industrial-control-panel-box-ccea58b4f827480787aa81d7490f93e2
+- VIP Rope Barrier, by RM3DB. https://sketchfab.com/3d-models/vip-rope-barrier-d2cbea78a142464ca701383192a500b1
+- Sci-Fi Computer Room, by Michael V. https://sketchfab.com/3d-models/sci-fi-computer-room-a149d5bfcef6496c9a0606b5ce5ebf27
+- Sink with faucet, by Annelida. https://sketchfab.com/3d-models/sink-with-faucet-8e32e72b0de64d9bacc3453f68682d7d
+- Snake plant scan LOWPOLY, by EvanLegrand. https://sketchfab.com/3d-models/snake-plant-scan-lowpoly-6f136e24e4184f758aeb8ef376099e2a
+- Hospital Stretcher, by Gunnar Correa. https://sketchfab.com/3d-models/hospital-stretcher-a74239ec0dfe454a906c339071855d87
+- Small Office Trash Can, by amhyde. https://sketchfab.com/3d-models/small-office-trash-can-8c3157c05951448ea20da62f2e0f6e81
+- Laboratory / Hospital Troly, by ferofluid. https://sketchfab.com/3d-models/laboratory-hospital-troly-7a520914b8cd429fb5972b01ee219814
+- XList Vault, by XList. https://sketchfab.com/3d-models/xlist-vault-a3be7371c5694c3b9f5d85184472c005
+- Waiting Chair, by RaflyNaHa. https://sketchfab.com/3d-models/waiting-chair-3bd109dcaaab463b92e747ad6f95f46f
+- Wheelchair, by Maxence Rouillet. https://sketchfab.com/3d-models/wheelchair-54911b7d81a44991804c87c6fc58c4df
+Walls, floors and ceilings: ambientCG and Poly Haven (CC0).
+
 LETTERING
   - Bebas Neue, (c) 2019 The Bebas Neue Project Authors (github.com/dharmatype/Bebas-Neue). SIL Open Font License 1.1.
   - Barlow Condensed, (c) 2017 The Barlow Project Authors (github.com/jpt/barlow). SIL Open Font License 1.1.
