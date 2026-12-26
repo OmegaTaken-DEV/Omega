@@ -99,6 +99,9 @@ GUN RECORDINGS
 GRENADE SOUNDS
   - Built from the gun recordings above, thunder from Freesound.org by way of ESC-50 (chrscrwfrd18, daveincamas, kijjaz; CC0), and metal, dirt and debris from the FilmCow Royalty Free Sound Effects Library.
 
+BOARDS BEING HIT AND TORN OFF
+  Cut and layered from Freesound.org recordings, by way of ESC-50 (K. J. Piczak): "Wood_Knocks_2" by RutgerMuller, "Door Knock - with urgency" by FreqMan, "Large wood door Knocking" by aroth4, "Knocking on a Door" by thecluegeek, "creaking-wood-screws" by alienistcog, "CrDr_002" by tec studios (all CC0), and "Wood Creak" by TimPryor (CC-BY).
+
 CREATURE SOUNDS, FOOTSTEPS, BREATHING, FIRE
   Cut up, layered and repitched from Freesound.org recordings, by way of the ESC-50 collection (K. J. Piczak):
   - "Distressed Mother Cow and Calves.wav" by lolamadeus. CC0
