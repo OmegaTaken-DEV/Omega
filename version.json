@@ -1,10 +1,10 @@
 {
- "version": "4.38 BETA",
+ "version": "4.39 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 8372160,
-   "sha": "0693f9b5a3763bba31067cbd10de4bd3de012a3f72a681358a1e6a421dccea17"
+   "size": 7953440,
+   "sha": "d7f446e0381cbc79bd47d14cb020d3766853f926c7a5cd01ea7b472cde779c9a"
   },
   {
    "name": "patch1.pck",
@@ -13,53 +13,53 @@
   },
   {
    "name": "patch10.pck",
-   "size": 87281312,
-   "sha": "4fc4f58eacf4d46a4b8374a9224d3aa1cb63ebf0b0d0bc6f93898a449c3ea8e3"
+   "size": 88068544,
+   "sha": "5662951d68c9fb69e6f8f1dc920c798da80756814a84ff2d9fc752ab73d10c1a"
   },
   {
    "name": "patch11.pck",
-   "size": 88016416,
-   "sha": "7139f8cfc12cc6ba5152320fb8cb66b7f6474c26f128bf7c734015b5d9ef24c1"
+   "size": 88383968,
+   "sha": "c4fc6ebae8241a4be8651e4e80547bb82b94746e2e3a88db25016760c5468a37"
   },
   {
    "name": "patch12.pck",
-   "size": 89961184,
-   "sha": "df1a3f87fb76777249a84e5d735368f0addef3a6370dfd45902b85d88976edea"
+   "size": 87916448,
+   "sha": "5ee787861161754702bd7c640d3b69ee7a485d03a8cd0053ea684a849e17f121"
   },
   {
    "name": "patch13.pck",
-   "size": 89989088,
-   "sha": "9468d6593dda8cf964b8758566704dff60a5e4116d5165d1e36b8611bdeff880"
+   "size": 87226432,
+   "sha": "6472ea8fbf518e119ce41a09d068a923f02152fa1edfb14831ab7276fc1b96f4"
   },
   {
    "name": "patch14.pck",
-   "size": 89914272,
-   "sha": "871c070acb82dd92f9117ccd7e7e4a46793387093ca73c3c7457a46da0487293"
+   "size": 89831360,
+   "sha": "a54ee34575715b63c3c8b31dad54a5675ab3201bf52724cc3e30c5906c294250"
   },
   {
    "name": "patch15.pck",
-   "size": 88560960,
-   "sha": "e1ecb3684cb31d4d21351f23777cc1b8ef79c2552a4506ad5c14582540dcf97c"
+   "size": 89863456,
+   "sha": "0aca004de741bf3b59b06b60b0b85b242f3dfe6d26daf1d21c09d34114fe0e46"
   },
   {
    "name": "patch16.pck",
-   "size": 86788608,
-   "sha": "e3a08ddcae8ad1fd080dded4c49d80fec3d7ae15d7153f70d4feb9a05b5623ef"
+   "size": 81266560,
+   "sha": "1b8bd316288dd15fbf7457ae399ff5505214cabf74d243efc1f3feae16efeadd"
   },
   {
    "name": "patch17.pck",
-   "size": 89309088,
-   "sha": "386a0e8182dbedd579f7caaf169ced22400423407e19173c74cc4452df6b21a2"
+   "size": 88782080,
+   "sha": "e94412725cad798fc9e8fb589ebef7773664e5edc5dfc4ac875cf2113122c1e8"
   },
   {
    "name": "patch18.pck",
-   "size": 89973600,
-   "sha": "7052b1b6ef6cc245b9e61bf108e08a365d68a33168459d09a16c01a3dad07622"
+   "size": 89760800,
+   "sha": "8483c9f83a68719b4f6bf744babcadf5b5934364edcb5b64324d922db2fb23b9"
   },
   {
    "name": "patch19.pck",
-   "size": 88353312,
-   "sha": "0b077859b37c8bb05b82753ac792c111bde25b7401c7d0ef938865e0724cd052"
+   "size": 89783040,
+   "sha": "10f5c1c4daa59c1d3ba880d92d04a69ed88ef2b04f304bd2dcf14ff82f3de58f"
   },
   {
    "name": "patch2.pck",
@@ -68,43 +68,48 @@
   },
   {
    "name": "patch20.pck",
-   "size": 88917696,
-   "sha": "cc230fbc2fcffcfa7c1a3520f9bb3f6e0bfd92d9943fe919abe7ec153b585faa"
+   "size": 89443584,
+   "sha": "43c55323dfca44e0d8819f4c6e5ce1acd3a8cb6f9de8c11cc2eef537e018e44f"
   },
   {
    "name": "patch21.pck",
-   "size": 89174368,
-   "sha": "e3f542342ffba760c73a7c78f347907f47cdb94a3a9b749717cbe831c85bce94"
+   "size": 88340960,
+   "sha": "fc5b6a1f2091645a0becf18ff2f7e48e2469def7b32e290677dbb3d0e419ee5a"
   },
   {
    "name": "patch22.pck",
-   "size": 84048864,
-   "sha": "b15226bcfd22d7100fecb0733d785ee7ba5e317c9cd5aeb2eb7c8879b0b78651"
+   "size": 88837568,
+   "sha": "22465c4542c405981942600814baadb7f6166f7d84d12aaceb60000a2d5e0f50"
   },
   {
    "name": "patch23.pck",
-   "size": 89797152,
-   "sha": "6105c0352fca036129a42404dee3b1b937ce0848785e7527d8d20e631a2b8d0c"
+   "size": 86044576,
+   "sha": "34659f7f589cf01308503970e6eb42efbf224649d01cc71f3ed10af2362dde06"
   },
   {
    "name": "patch24.pck",
-   "size": 89680416,
-   "sha": "2a96958475f19781f0946c4658ede86173f746cdc62d846e26086cc5a2ef9cfe"
+   "size": 89412448,
+   "sha": "b6743b79e1ce1f3e40a9231ea07f04540986c137fc2c4fbe86f4160c1e061e9e"
   },
   {
    "name": "patch25.pck",
-   "size": 74842976,
-   "sha": "695c0f4cafa98de49750977cbaa1cb111a4d5266ec2a19612d9c9c274a3df887"
+   "size": 87467232,
+   "sha": "1a4714ff15933d90d7aa815094f61eca4c232abbf425cb4a3040d293eb58a7c6"
   },
   {
    "name": "patch26.pck",
-   "size": 85520544,
-   "sha": "e511e9a1c047b7a6fcd58ee504fa2a58d8a8c6ac16b8c1e7de944f8d749f8c97"
+   "size": 32469664,
+   "sha": "840bd2c04d4f9897622dbe3eb612b10d024e39f8229b1ebafa08b9bb564a4f63"
   },
   {
    "name": "patch27.pck",
-   "size": 8152992,
-   "sha": "44a7dd57d7c48cf06dc10d91ec7b9e34b3b4722512a2cfd77e7568ccb80f6621"
+   "size": 85925024,
+   "sha": "1b88a7f1acdf3e9caeaf0e0956aa4dd3a3e7a4364ca7d2c4eb57880658353a3c"
+  },
+  {
+   "name": "patch28.pck",
+   "size": 37487296,
+   "sha": "c27f6483c12b37a6b00069b90f88f32c9e48f626d1d2fad528f3b388e9c6db9e"
   },
   {
    "name": "patch3.pck",
@@ -118,28 +123,28 @@
   },
   {
    "name": "patch5.pck",
-   "size": 84241920,
-   "sha": "b8bce2b4d75f34dc5b67150e74c186642064e8717a1401543dc27ebdbc4d61f7"
+   "size": 86339456,
+   "sha": "ffc8cc88374a1048d8d29dbe03bfe5bf9187adcef1c438e7b5702e875039e49f"
   },
   {
    "name": "patch6.pck",
-   "size": 82949856,
-   "sha": "eb303b5b16d548b1804647277c4812f6be516622f6f409b0580bb2ae81316864"
+   "size": 85047392,
+   "sha": "9932079c8d9c62ede015c82867131dd7e8011e4423a095416d4bc37761ae7512"
   },
   {
    "name": "patch7.pck",
-   "size": 89869600,
-   "sha": "f8934ffd75e900204bc50de18fd81e05323cc0cad4a8bd2bffe355fa13477c8b"
+   "size": 89040064,
+   "sha": "4daba70c60d6473ec4f86fd7a81b7a09f7fdd7f5ff58a8e93d5e44e1882f795a"
   },
   {
    "name": "patch8.pck",
-   "size": 88072960,
-   "sha": "b7ce751b76f6e76fbffd4432a9a2d7e72d041f7c34ccf0bcb95a217f74f836b7"
+   "size": 89170560,
+   "sha": "407e69c1e37202cd62778e9fe68e3cb919796ca370a896eb9b64dcf60c9a6a91"
   },
   {
    "name": "patch9.pck",
-   "size": 89731904,
-   "sha": "78457e01f242df7d2afa60540eb61ee20ccad258520689bc2d01aa4cbf429ea5"
+   "size": 88822784,
+   "sha": "d856fa0fa4183dd3357a70b8a4d8359cd17b25b73fe42a694263c3417a0868bc"
   }
  ]
 }
