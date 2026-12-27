@@ -317,3 +317,6 @@ NEW IN V 4.38
 
 NEW IN V 4.39
 New maps: Terminal 2 and Club at Rocky's, built by us. The building, airliner, containers and tower are our own models. Plants, ground and surfaces from Poly Haven (CC0).
+
+NEW IN V 4.40
+Nothing new from outside. Player movement, gun holds and the club's lobby lights are our own work.
