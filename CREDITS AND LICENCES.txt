@@ -309,3 +309,8 @@ NEW IN V 4.37
 - Hidden songs: "Dance of the Dead" by HoliznaCC0 and "Dubstep Attack 666" by Soundtrack 4 Life, both CC0. Slowed down and changed.
 - The Splicer, the Sherpa Stout machine, the wrecked helicopter, the wolves' new heads, and the sounds of the crash: made for this game by Omega. The wolf's body and movement are still three-premade's (CC0), altered.
 - The pilot, the medic and the voice from Summit: Kokoro-82M text to speech, Apache 2.0.
+
+
+NEW IN V 4.38
+- The Rooftop rebuilt. Trees and plants from Poly Haven (CC0): island_tree_01, island_tree_02, island_tree_03, jacaranda_tree, tree_small_02, didelta_spinosa, searsia_lucida, wild_rooibos_bush, fern_02, nettle_plant, grass_medium_01, grass_medium_02. Altered: cut down, and leaf pictures made from them.
+- New ground, brick, rust, wood and concrete surfaces on the Rooftop: Poly Haven (CC0).
