@@ -298,3 +298,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 NEW IN V 4.35
 Science, gadget, city, industrial and food models in Summit Station: from asset packs supplied by Tyler.
+
+
+NEW IN V 4.37
+- The four classes (Doctor, Scientist, Marine, Navy Corpsman): Microsoft Rocketbox avatars, (c) Microsoft, MIT. Altered: uniforms repainted, skeleton renamed, mask, goggles and aid bag made for this game.
+- 15 new guns in V 4.37 (Model 1894, Lee-Enfield No. 4, DP-28, Sten Mk V, Derringer, AUG A3, MP7A1, G36C, M249, AA-12 Drum, Kestrel, Wasp, Bastion, Longwatch, Talon): modelled for this game by Omega. Their shots are layered from the recordings already listed.
+- The crying: "Shaky breaths - frightened scared young lady girl teenager" by AderuMoro (freesound 213293), CC BY 3.0. Altered.
+- Dogs far off: "80 CC0 creature SFX" by rubberduck. CC0. Altered.
+- Hidden recordings: Kokoro-82M text to speech, Apache 2.0.
+- Hidden songs: "Dance of the Dead" by HoliznaCC0 and "Dubstep Attack 666" by Soundtrack 4 Life, both CC0. Slowed down and changed.
+- The Splicer, the Sherpa Stout machine, the wrecked helicopter, the wolves' new heads, and the sounds of the crash: made for this game by Omega. The wolf's body and movement are still three-premade's (CC0), altered.
+- The pilot, the medic and the voice from Summit: Kokoro-82M text to speech, Apache 2.0.
