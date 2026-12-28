@@ -1,10 +1,10 @@
 {
- "version": "5.54 BETA",
+ "version": "5.55 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 67317088,
-   "sha": "dbabedf9bbdf1c3e29bcf14a25d597516bf42d23fff14c638d21b322087f95bb"
+   "size": 8203040,
+   "sha": "636ae2f2a3b24dba3ac90fb6b61a29887106ee5d4007438c2ff08d5197d4735b"
   },
   {
    "name": "patch1.pck",
@@ -180,6 +180,11 @@
    "name": "patch35.pck",
    "size": 4195648,
    "sha": "64401394c5d69b99ee4c45095415cfbada6cdc814185fe4631876a77c0ced547"
+  },
+  {
+   "name": "patch36.pck",
+   "size": 59114176,
+   "sha": "fac2be2b94621d830ec196a53e50488c4a21dc1b6dce1683abefde9141595064"
   }
  ]
 }
