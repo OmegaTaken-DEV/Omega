@@ -323,3 +323,10 @@ Nothing new from outside. Player movement, gun holds and the club's lobby lights
 
 NEW IN V 4.41
 - The Earth on the map screen: NASA Blue Marble and relief imagery (public domain), copies from the three-globe package (MIT, Vasco Asturiano). Coastlines and borders from Natural Earth (public domain), by way of world-atlas (ISC, Michael Bostock). Relit and coloured by us.
+
+NEW IN V 4.42
+- DEADFALL replaces Terminal 2. Built by us: the cabins, the fence, the plane, the creek. The redwoods are made from Poly Haven's scanned fir tree (CC0), altered.
+- From Poly Haven (CC0): rock_moss_set_01, rock_moss_set_02, single_root, modular pier, anthurium, calathea, pachira, vintage_suitcase, medical_box, metal_jerrycan_green, plastic_jerrycan, wooden_ladder, old_tyre, wicker_basket_02, hand_truck; surfaces weathered_brown_planks, wood_trunk_wall, brown_mud_leaves_01, clean_pebbles.
+- The creek: "Stream" by mystiscool (freesound 7138), CC BY. Altered: trimmed and looped. https://creativecommons.org/licenses/by/3.0/
+- The generators: "Diesel Truck Idling Front" by ibirdfilm, CC0. The crickets: "crickets" by FreethinkerAnon, CC0. Altered.
+- The hidden radio messages on DEADFALL: Kokoro-82M text to speech, Apache 2.0.

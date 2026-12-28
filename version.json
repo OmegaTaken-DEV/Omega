@@ -1,10 +1,10 @@
 {
- "version": "4.41 BETA",
+ "version": "4.42 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 19361056,
-   "sha": "882c0bb0e4a45a9b05c82e4023b5bb86d10f4d45f29dc247311ca830dd07f4e2"
+   "size": 8283744,
+   "sha": "fdc12246f14b9f6be6ed594efe4ffe9891e4f90a62ba0ac40cd25db0b9acb99c"
   },
   {
    "name": "patch1.pck",
@@ -112,9 +112,19 @@
    "sha": "f05b1897860b6346f1559123a5d6722e036ab487d6ffd8f54c8efae9da6da0ec"
   },
   {
+   "name": "patch29.pck",
+   "size": 87023488,
+   "sha": "960a5be5fd4a316b5937de1877cd400c37a219c9a25c28445ababc0c95f1f650"
+  },
+  {
    "name": "patch3.pck",
    "size": 79248032,
    "sha": "80a5fafece2358180d047a61757f0e5e898bacb0d21c5cffe3b6f60302807767"
+  },
+  {
+   "name": "patch30.pck",
+   "size": 83816896,
+   "sha": "b76d5f3f2cd4e006600b7a95d9160ca7e3e2cb6b61faf7f3dfcf41f3b8feae22"
   },
   {
    "name": "patch4.pck",
