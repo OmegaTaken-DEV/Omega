@@ -330,3 +330,5 @@ NEW IN V 4.42
 - The creek: "Stream" by mystiscool (freesound 7138), CC BY. Altered: trimmed and looped. https://creativecommons.org/licenses/by/3.0/
 - The generators: "Diesel Truck Idling Front" by ibirdfilm, CC0. The crickets: "crickets" by FreethinkerAnon, CC0. Altered.
 - The hidden radio messages on DEADFALL: Kokoro-82M text to speech, Apache 2.0.
+- Operator models (5.43): Microsoft Rocketbox (Military_Male_01 and 06, Military_Female_01 and 02, Medical_Female_01 and 02, the head of Male_Adult_12), (c) Microsoft, MIT. Altered. The camo patterns were drawn for this game.
+- Flags beside the camo names: flag-icons, (c) Panayiotis Lipiridis, MIT.
