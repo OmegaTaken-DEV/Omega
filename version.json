@@ -1,10 +1,10 @@
 {
- "version": "4.40 BETA",
+ "version": "4.41 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 7961984,
-   "sha": "92287a1e723b844a4cb11b5ba3c88469447ace9fd86922c07d693f5e025fc43f"
+   "size": 19361056,
+   "sha": "882c0bb0e4a45a9b05c82e4023b5bb86d10f4d45f29dc247311ca830dd07f4e2"
   },
   {
    "name": "patch1.pck",

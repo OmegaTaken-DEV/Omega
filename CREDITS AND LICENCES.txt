@@ -320,3 +320,6 @@ New maps: Terminal 2 and Club at Rocky's, built by us. The building, airliner, c
 
 NEW IN V 4.40
 Nothing new from outside. Player movement, gun holds and the club's lobby lights are our own work.
+
+NEW IN V 4.41
+- The Earth on the map screen: NASA Blue Marble and relief imagery (public domain), copies from the three-globe package (MIT, Vasco Asturiano). Coastlines and borders from Natural Earth (public domain), by way of world-atlas (ISC, Michael Bostock). Relit and coloured by us.
