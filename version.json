@@ -1,10 +1,10 @@
 {
- "version": "8.21 BETA",
+ "version": "8.22 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 9046912,
-   "sha": "27da24b70a5a27e4c1e05bb699bef370737e1348194652736a97d99902c72378"
+   "size": 9048768,
+   "sha": "d34b7b1c94620960fcac38ea770444174d6f7c11abc69bd4732c9cc751f5229f"
   },
   {
    "name": "patch1.pck",
@@ -305,6 +305,11 @@
    "name": "patch60.pck",
    "size": 50398016,
    "sha": "4b200f1439f59fa49626e1eb8c8ed5e4ce32c87c1e6b271aa6d7f09acccebbd9"
+  },
+  {
+   "name": "patch61.pck",
+   "size": 1518880,
+   "sha": "801e6ad211c6d4fb7975bbb1d32a323bb2f57f957038f737d542146a922d5df0"
   }
  ]
 }
