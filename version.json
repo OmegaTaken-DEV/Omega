@@ -1,10 +1,10 @@
 {
- "version": "8.00 BETA",
+ "version": "8.10 BETA",
  "files": [
   {
    "name": "main.pck",
    "size": 9036032,
-   "sha": "b3519aec6b51544271ce69ff5b0228007c8c7ec61206b8628b2235e15da2b74d"
+   "sha": "febe1b008ffe9978d349479992a65794249d475f45d64f7f5ca7cea48e6c3ffc"
   },
   {
    "name": "patch1.pck",
@@ -295,6 +295,11 @@
    "name": "patch58.pck",
    "size": 87634048,
    "sha": "0c834cb2d2f62d71190b452b267db58b532583eedb943ddc0eb311b881b8863d"
+  },
+  {
+   "name": "patch59.pck",
+   "size": 69164064,
+   "sha": "9dda8513ed7ba165586ba617fafb9165c21035b2ea0b9b1028740f60abc78f11"
   }
  ]
 }
