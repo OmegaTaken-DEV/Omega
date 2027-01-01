@@ -1,10 +1,10 @@
 {
- "version": "5.98 BETA",
+ "version": "5.99 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 8530048,
-   "sha": "e6392df5066944488c8d32fe536b5d4cbcc76c2ed98145de6c6efcba5e097ea5"
+   "size": 8530080,
+   "sha": "55cad1753e1208d0e0c4b299785e205b80d7907e9d6392ee42b81b3a31eb61d9"
   },
   {
    "name": "patch1.pck",
