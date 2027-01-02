@@ -1,10 +1,10 @@
 {
- "version": "10.50 BETA",
+ "version": "10.60 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 9649120,
-   "sha": "c1d60bf76fe802aae375a33e3f23705dffb1930d2a9c70df0509d2178dd0b8cb"
+   "size": 9651680,
+   "sha": "f510e981715613bb2ad05285612b921f4cfd867b6f9d32f2993526d0d6282903"
   },
   {
    "name": "patch1.pck",
@@ -400,6 +400,11 @@
    "name": "patch79.pck",
    "size": 4766016,
    "sha": "2ec0600925d1c533bd7e3803a2ffe61e9a5ea2b8901fc89eae50626e297dc887"
+  },
+  {
+   "name": "patch80.pck",
+   "size": 128,
+   "sha": "1dbb6b3d87caf8046e6fa5d8c29fe4d7c21905ae0e5838d9b6fb34b29f3b67fd"
   }
  ]
 }
