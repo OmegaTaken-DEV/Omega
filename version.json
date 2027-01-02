@@ -1,10 +1,10 @@
 {
- "version": "11.00 BETA",
+ "version": "11.10 BETA",
  "files": [
   {
    "name": "main.pck",
-   "size": 9817792,
-   "sha": "562a220ba697afea34eb95ee5cb8bbe5f7c27796b364e210ebbca64a94d8cb6e"
+   "size": 9845856,
+   "sha": "a91d15e680a8d6e23b41a57f07f2e6b42660b3b8e6ac57ca3ea034846cbba726"
   },
   {
    "name": "patch1.pck",
